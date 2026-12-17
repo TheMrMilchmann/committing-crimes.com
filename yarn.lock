@@ -3269,6 +3269,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@vue/language-core@npm:3.4.2":
+  version: 3.4.2
+  resolution: "@vue/language-core@npm:3.4.2"
+  dependencies:
+    "@volar/language-core": "npm:2.4.33"
+    "@vue/compiler-dom": "npm:^3.5.0"
+    "@vue/shared": "npm:^3.5.0"
+    alien-signals: "npm:^3.2.1"
+    muggle-string: "npm:^0.4.1"
+    path-browserify: "npm:^1.0.1"
+    picomatch: "npm:^4.0.4"
+  checksum: 10c0/3552a4c0f4c530e20c15039cd9124af2072c9eb692c642cea47a0888347296994b42d9d46e3584fc92f8320b963bb963747746365b47c52334915269e27e83c9
+  languageName: node
+  linkType: hard
+
 "@vue/reactivity@npm:3.5.47":
   version: 3.5.47
   resolution: "@vue/reactivity@npm:3.5.47"
@@ -10012,16 +10027,16 @@ __metadata:
   linkType: hard
 
 "vue-tsc@npm:~3.4.0":
-  version: 3.4.1
-  resolution: "vue-tsc@npm:3.4.1"
+  version: 3.4.2
+  resolution: "vue-tsc@npm:3.4.2"
   dependencies:
     "@volar/typescript": "npm:2.4.33"
-    "@vue/language-core": "npm:3.4.1"
+    "@vue/language-core": "npm:3.4.2"
   peerDependencies:
     typescript: ">=5.0.0"
   bin:
     vue-tsc: ./bin/vue-tsc.js
-  checksum: 10c0/d7003632d23c9daaf00173090f94b3ed3eb7eb505066dbd84d5fcd8d55d4bf68a90e52e57f6de96e48e508f02dfcf2bfe54a42f9130ba38f90de4ed843414d97
+  checksum: 10c0/80dd7aecccf3b691b057edbc72ba4dbc67931f57d64ca191ac05645574dd21f679db35dc63b2215f2c792e3794150c04ee6539161e72ad8b9609f6aa9724520f
   languageName: node
   linkType: hard
 
