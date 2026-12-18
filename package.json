@@ -21,7 +21,7 @@
     "nuxt": "^4.0.1",
     "nuxt-jsonld": "^3.0.0",
     "remark-math": "^6.0.0",
-    "rollup": "^4.24.4",
+    "rollup": "^5.0.0",
     "rss": "^1.2.2",
     "sitemap": "^10.0.0",
     "typescript": "^6.0.0",
