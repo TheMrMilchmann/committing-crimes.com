@@ -1224,6 +1224,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@isaacs/nonrecursive-glob-match@npm:^1.1.10":
+  version: 1.1.10
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.10"
+  checksum: 10c0/99b36dc89f185d15202306f5372a5f9246e2df494d6ad5b9226e966579dbc34f028169b9abc6ebdc031583f6099efca88ecb1266d0e74d2ae11eb05100dbbf45
+  languageName: node
+  linkType: hard
+
 "@jridgewell/gen-mapping@npm:^0.3.12, @jridgewell/gen-mapping@npm:^0.3.5":
   version: 0.3.13
   resolution: "@jridgewell/gen-mapping@npm:0.3.13"
@@ -1396,25 +1403,25 @@ __metadata:
   linkType: hard
 
 "@nuxt/content@npm:^3.0.0":
-  version: 3.17.0
-  resolution: "@nuxt/content@npm:3.17.0"
+  version: 3.17.1
+  resolution: "@nuxt/content@npm:3.17.1"
   dependencies:
-    "@nuxt/kit": "npm:^4.6.4"
-    "@nuxtjs/mdc": "npm:^0.23.4"
-    "@shikijs/langs": "npm:^4.6.0"
-    "@sqlite.org/sqlite-wasm": "npm:3.53.0-build1"
+    "@nuxt/kit": "npm:^4.7.1"
+    "@nuxtjs/mdc": "npm:^0.23.7"
+    "@shikijs/langs": "npm:^4.6.1"
+    "@sqlite.org/sqlite-wasm": "npm:3.54.1-build1"
     "@standard-schema/spec": "npm:^1.1.0"
     "@webcontainer/env": "npm:^1.1.1"
     c12: "npm:^3.3.4"
-    chokidar: "npm:^5.0.0"
+    chokidar: "npm:^6.0.1"
     consola: "npm:^3.4.2"
     db0: "npm:^0.4.2"
     defu: "npm:^6.1.7"
     destr: "npm:^2.0.5"
-    git-url-parse: "npm:^16.1.0"
+    git-url-parse: "npm:^16.1.1"
     h3: "npm:^1.15.11"
-    hookable: "npm:^5.5.3"
-    isomorphic-git: "npm:^1.44.16"
+    hookable: "npm:^6.1.2"
+    isomorphic-git: "npm:^1.45.14"
     jiti: "npm:^2.7.0"
     json-schema-to-typescript-lite: "npm:^15.0.0"
     mdast-util-to-hast: "npm:^13.2.2"
@@ -1426,7 +1433,7 @@ __metadata:
     micromark-util-sanitize-uri: "npm:^2.0.1"
     micromatch: "npm:^4.0.8"
     minimark: "npm:^0.2.0"
-    minimatch: "npm:^11.0.9"
+    minimatch: "npm:^11.0.19"
     nuxt-component-meta: "npm:0.19.0"
     nypm: "npm:^0.6.12"
     ohash: "npm:^2.0.12"
@@ -1434,7 +1441,7 @@ __metadata:
     pkg-types: "npm:^2.4.0"
     remark-mdc: "npm:^3.11.1"
     scule: "npm:^1.3.0"
-    shiki: "npm:^4.6.0"
+    shiki: "npm:^4.6.1"
     slugify: "npm:^1.6.9"
     socket.io-client: "npm:^4.8.4"
     std-env: "npm:^4.3.0"
@@ -1444,16 +1451,16 @@ __metadata:
     unified: "npm:^11.0.5"
     unist-util-stringify-position: "npm:^4.0.0"
     unist-util-visit: "npm:^5.2.0"
-    unplugin: "npm:^3.7.0"
+    unplugin: "npm:^3.8.0"
     zod: "npm:^3.25.76"
     zod-to-json-schema: "npm:^3.25.2"
   peerDependencies:
     "@electric-sql/pglite": "*"
     "@libsql/client": "*"
-    "@valibot/to-json-schema": ^1.5.0
+    "@valibot/to-json-schema": ^1.8.1
     better-sqlite3: ^12.5.0 || ^13.0.0
     sqlite3: "*"
-    valibot: ^1.2.0
+    valibot: ^1.6.0
   peerDependenciesMeta:
     "@electric-sql/pglite":
       optional: true
@@ -1467,7 +1474,7 @@ __metadata:
       optional: true
     valibot:
       optional: true
-  checksum: 10c0/3acd37824dd7187434985132ffab710e865c7463ae40f0161eff2a0eb6d8880d9f80fecf15e55392e12fd9de6ac129c654244f42dddf470e989dc7cec6c72caa
+  checksum: 10c0/0a33ff4a3ff0766b7a1fc2d429c631d4955699631bb273d89b0a81acfc344e492309e9794d3b1d66c9996472aefb0cf6c469c659314df3da239ed37be140ac6c
   languageName: node
   linkType: hard
 
@@ -1837,18 +1844,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxtjs/mdc@npm:^0.23.4":
-  version: 0.23.5
-  resolution: "@nuxtjs/mdc@npm:0.23.5"
+"@nuxtjs/mdc@npm:^0.23.7":
+  version: 0.23.7
+  resolution: "@nuxtjs/mdc@npm:0.23.7"
   dependencies:
     "@nuxt/kit": "npm:^4.7.1"
-    "@shikijs/core": "npm:^4.6.0"
-    "@shikijs/engine-javascript": "npm:^4.6.0"
-    "@shikijs/engine-oniguruma": "npm:^4.6.0"
-    "@shikijs/langs": "npm:^4.6.0"
-    "@shikijs/themes": "npm:^4.6.0"
-    "@shikijs/transformers": "npm:^4.6.0"
-    "@shikijs/types": "npm:^4.6.0"
+    "@shikijs/core": "npm:^4.6.1"
+    "@shikijs/engine-javascript": "npm:^4.6.1"
+    "@shikijs/engine-oniguruma": "npm:^4.6.1"
+    "@shikijs/langs": "npm:^4.6.1"
+    "@shikijs/themes": "npm:^4.6.1"
+    "@shikijs/transformers": "npm:^4.6.1"
+    "@shikijs/types": "npm:^4.6.1"
     "@types/hast": "npm:^3.0.5"
     "@types/mdast": "npm:^4.0.4"
     "@types/unist": "npm:^3.0.3"
@@ -1882,14 +1889,14 @@ __metadata:
     remark-rehype: "npm:^11.1.2"
     remark-stringify: "npm:^11.0.0"
     scule: "npm:^1.3.0"
-    shiki: "npm:^4.6.0"
+    shiki: "npm:^4.6.1"
     ufo: "npm:^1.6.4"
     unified: "npm:^11.0.5"
     unist-builder: "npm:^4.0.0"
     unist-util-visit: "npm:^5.2.0"
     unwasm: "npm:^0.6.3"
     vfile: "npm:^6.0.3"
-  checksum: 10c0/d17e030f01ae8a3737345c526e741a1ca2fa40e3cb18bb2ae9df263a06088e15f95c59dcbb55ffdf2af4b35ebd0ed94c94be5caa2aa57dbdd3219602e2e7d5f4
+  checksum: 10c0/4aec439659015a5087a1ad1274e694ee9e716b55bf5c9002fe8d4421b147e15e6238d11951f0ed8a1509a903abc9ba6dfe526f4c90f6dae01e43b05706899797
   languageName: node
   linkType: hard
 
@@ -2335,7 +2342,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rolldown/pluginutils@npm:^1.0.0, @rolldown/pluginutils@npm:^1.0.1, @rolldown/pluginutils@npm:^1.1.1":
+"@rolldown/pluginutils@npm:^1.0.0, @rolldown/pluginutils@npm:^1.0.1, @rolldown/pluginutils@npm:^1.1.1, @rolldown/pluginutils@npm:^1.1.2":
   version: 1.1.2
   resolution: "@rolldown/pluginutils@npm:1.1.2"
   checksum: 10c0/e8efec560238e1e2aa6ac784a81dd6c2c1aae195c9eac1f8f4c1df43a6426d10c4c8c537fed9c5d0a1867b57c3258b7e0bdaff3a426f7d9dc995310b6f22fffe
@@ -2833,86 +2840,91 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@shikijs/core@npm:4.6.1, @shikijs/core@npm:^4.6.0":
-  version: 4.6.1
-  resolution: "@shikijs/core@npm:4.6.1"
+"@shikijs/core@npm:4.8.2, @shikijs/core@npm:^4.6.1":
+  version: 4.8.2
+  resolution: "@shikijs/core@npm:4.8.2"
   dependencies:
-    "@shikijs/primitive": "npm:4.6.1"
-    "@shikijs/types": "npm:4.6.1"
+    "@shikijs/primitive": "npm:4.8.2"
+    "@shikijs/types": "npm:4.8.2"
     "@shikijs/vscode-textmate": "npm:^10.1.0"
     "@types/hast": "npm:^3.0.5"
-    hast-util-to-html: "npm:^9.0.6"
-  checksum: 10c0/e84d98fcbf36b04e18769e45b8779f30cae594c1b9280e36ea7a6a5668c8ebe6fd556ecc76b2c7083f23d5ad055fa0676df9ec9c35a95c02035abed1a77bb11e
+    hast-util-to-html: "npm:^9.0.7"
+  checksum: 10c0/82d51c06e154a4c20bf55436434cb300776086bd034868a78f93b2aa95079f3e7e678276f900a6062df89d3022c3c582f9e50cc6fda246a32c6b2b833d219cae
   languageName: node
   linkType: hard
 
-"@shikijs/engine-javascript@npm:4.6.1, @shikijs/engine-javascript@npm:^4.6.0":
-  version: 4.6.1
-  resolution: "@shikijs/engine-javascript@npm:4.6.1"
+"@shikijs/engine-javascript@npm:4.8.2, @shikijs/engine-javascript@npm:^4.6.1":
+  version: 4.8.2
+  resolution: "@shikijs/engine-javascript@npm:4.8.2"
   dependencies:
-    "@shikijs/types": "npm:4.6.1"
+    "@shikijs/types": "npm:4.8.2"
     "@shikijs/vscode-textmate": "npm:^10.1.0"
     oniguruma-to-es: "npm:^4.3.6"
-  checksum: 10c0/b248a2ebc93aee178b9240ad65e544aed6c24296c9fdd13ddb6bd25d7f6a0ba3f6223180ede4acb4973e715e426a0eeb63d83c69ba9ee22dd9531b72c0f18de3
+  checksum: 10c0/5c1048b2e32038458aa26b7daa64c90e4b93d01ed3751a5c621e46626623170c1cd989029df0094e422c0d2035b12baaae4f0a2fcd1f085924d6cc6a5c91b238
   languageName: node
   linkType: hard
 
-"@shikijs/engine-oniguruma@npm:4.6.1, @shikijs/engine-oniguruma@npm:^4.6.0":
-  version: 4.6.1
-  resolution: "@shikijs/engine-oniguruma@npm:4.6.1"
+"@shikijs/engine-oniguruma@npm:4.8.2, @shikijs/engine-oniguruma@npm:^4.6.1":
+  version: 4.8.2
+  resolution: "@shikijs/engine-oniguruma@npm:4.8.2"
   dependencies:
-    "@shikijs/types": "npm:4.6.1"
+    "@shikijs/types": "npm:4.8.2"
     "@shikijs/vscode-textmate": "npm:^10.1.0"
-  checksum: 10c0/e3f670dae10531593bb6bcd506f8d9f95435277a7af096e9ed0074d3f78e6944c5ee1bb03fc036d7e8bcca3b05f084a523f49a1fbd02ea4bfeb653e0e9dea0d4
+  checksum: 10c0/38d94d5bdbc5842c1244f6782db461cca13e7eb3c4d20a6a4b3bfd3a599435149d8c358f8b56e9f6831718a526f840abd4982e98102280582602e200cbebb548
   languageName: node
   linkType: hard
 
-"@shikijs/langs@npm:4.6.1, @shikijs/langs@npm:^4.6.0":
-  version: 4.6.1
-  resolution: "@shikijs/langs@npm:4.6.1"
+"@shikijs/langs@npm:4.8.2, @shikijs/langs@npm:^4.6.1":
+  version: 4.8.2
+  resolution: "@shikijs/langs@npm:4.8.2"
   dependencies:
-    "@shikijs/types": "npm:4.6.1"
-  checksum: 10c0/17629f303dcbdbfeef162685103f83ef43bdba340433cabccfcee5d02058236c7611fbda3759c84db1ae4ce05e213218f31c40427a0842231213cba270121bd5
+    "@shikijs/types": "npm:4.8.2"
+  checksum: 10c0/b38dd2d5127ebcdec72335ee75252234ed84889e0ed67ed8161c8f83429dd21f3853ad65c6f4d5e91d7f8ffd3344fbcdaccb2eba431f5be01d7f9f19501c4ec8
   languageName: node
   linkType: hard
 
-"@shikijs/primitive@npm:4.6.1":
-  version: 4.6.1
-  resolution: "@shikijs/primitive@npm:4.6.1"
+"@shikijs/primitive@npm:4.8.2":
+  version: 4.8.2
+  resolution: "@shikijs/primitive@npm:4.8.2"
   dependencies:
-    "@shikijs/types": "npm:4.6.1"
-    "@shikijs/vscode-textmate": "npm:^10.1.0"
-    "@types/hast": "npm:^3.0.5"
-  checksum: 10c0/a44a9de5909664a59b520313a1dbb626148b747e08fdf957c671099359c958d6f9c7647e421d88cfa43d5a316d42a0c6f1609d98032d8db8760cbdf7a076e9b8
-  languageName: node
-  linkType: hard
-
-"@shikijs/themes@npm:4.6.1, @shikijs/themes@npm:^4.6.0":
-  version: 4.6.1
-  resolution: "@shikijs/themes@npm:4.6.1"
-  dependencies:
-    "@shikijs/types": "npm:4.6.1"
-  checksum: 10c0/9df83d40d1bf6f8edecd16389c934e5339cc06f96f3ed3db8ae17dad56be281d0b34e8302002cf8930929ee8f1b2197467a37ed5e2b9d3c28e05db760e837fa7
-  languageName: node
-  linkType: hard
-
-"@shikijs/transformers@npm:^4.6.0":
-  version: 4.6.1
-  resolution: "@shikijs/transformers@npm:4.6.1"
-  dependencies:
-    "@shikijs/core": "npm:4.6.1"
-    "@shikijs/types": "npm:4.6.1"
-  checksum: 10c0/c876005fe6de5139bac8af21f2e826ad3c64ac945bde38f732c7a881d2ef24621d86cb9d1690c5672a38846bf84486fdaec92bf0b953cc74ae2503baca7fc06f
-  languageName: node
-  linkType: hard
-
-"@shikijs/types@npm:4.6.1, @shikijs/types@npm:^4.6.0":
-  version: 4.6.1
-  resolution: "@shikijs/types@npm:4.6.1"
-  dependencies:
+    "@shikijs/types": "npm:4.8.2"
     "@shikijs/vscode-textmate": "npm:^10.1.0"
     "@types/hast": "npm:^3.0.5"
-  checksum: 10c0/55d347cf6f732d5aa4412d36f558d9ce38421fccb66b315c6038e5ac66bd2a627ad5ad43f56f58e9d37fe03a789fcd9d3b7011138510436b4ff9cc5099a94f17
+  checksum: 10c0/3f6cc6f7b2581a6e9038377777c3eee29bbdac8ec0cd404e7ac4ea5541514d07746f4e8019e321283b7e2d4966becfc923b7801a1eb4730c1d645cc17cc89ec9
+  languageName: node
+  linkType: hard
+
+"@shikijs/themes@npm:4.8.2, @shikijs/themes@npm:^4.6.1":
+  version: 4.8.2
+  resolution: "@shikijs/themes@npm:4.8.2"
+  dependencies:
+    "@shikijs/types": "npm:4.8.2"
+  checksum: 10c0/bb28061f64eb57f5866e3401663b1c97f9ff52872f1f466befbdbd603a87eaf6cb0bce691fdd337c5d47f627638696a65866d60ce1b42ff66934096bbfda3526
+  languageName: node
+  linkType: hard
+
+"@shikijs/transformers@npm:^4.6.1":
+  version: 4.8.2
+  resolution: "@shikijs/transformers@npm:4.8.2"
+  dependencies:
+    "@shikijs/core": "npm:4.8.2"
+    "@shikijs/types": "npm:4.8.2"
+  peerDependencies:
+    colorjs.io: ^0.6.0 || ^0.7.0
+  peerDependenciesMeta:
+    colorjs.io:
+      optional: true
+  checksum: 10c0/34e1a84d5ebe81220d3460ddb2f465b970343f2dcedf503701e0f9c4c1ddf61e446d27eb53efec3cd341fa9ecc80a42010c3f1a23ddff1c5fd1f3f72520d6b2a
+  languageName: node
+  linkType: hard
+
+"@shikijs/types@npm:4.8.2, @shikijs/types@npm:^4.6.1":
+  version: 4.8.2
+  resolution: "@shikijs/types@npm:4.8.2"
+  dependencies:
+    "@shikijs/vscode-textmate": "npm:^10.1.0"
+    "@types/hast": "npm:^3.0.5"
+  checksum: 10c0/0fe49a523da51727c93249ce36159c23d93c05ba24c5d1bf0cd815d5f0a97aab749c4cddd5bbe66f3a85c80e499f1f61be310d030ff926d5aad2c4da7ff50a88
   languageName: node
   linkType: hard
 
@@ -2958,10 +2970,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sqlite.org/sqlite-wasm@npm:3.53.0-build1":
-  version: 3.53.0-build1
-  resolution: "@sqlite.org/sqlite-wasm@npm:3.53.0-build1"
-  checksum: 10c0/9a03c170aa2bd07c346097ca1709b3721a46213ed82d67330966e1aecdcd25f39d5ce664b2471c1268a7b8b47a8f6d6783e464b3eece15ad6f96dccd15a5bb92
+"@sqlite.org/sqlite-wasm@npm:3.54.1-build1":
+  version: 3.54.1-build1
+  resolution: "@sqlite.org/sqlite-wasm@npm:3.54.1-build1"
+  checksum: 10c0/c4fa84f8d8b0ea670b2483db20678b8d479a6386467e9546c8bbc2a3e69e5eecfbcfaec7e65c084d3ca689f68992a22d30a1c7fee829a13f3c53283761adfd59
   languageName: node
   linkType: hard
 
@@ -3942,6 +3954,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"brace-expansion@npm:^5.1.6":
+  version: 5.1.6
+  resolution: "brace-expansion@npm:5.1.6"
+  dependencies:
+    balanced-match: "npm:^4.0.2"
+  checksum: 10c0/853d067337ae8a971ef55c0883d7145b3eba1582fb673de8933ba6215868dfb1ba299081549a98e4d80a84efdb81bc5dfd4d6657c26892ffc59f3da8d6969314
+  languageName: node
+  linkType: hard
+
 "braces@npm:^3.0.3":
   version: 3.0.3
   resolution: "braces@npm:3.0.3"
@@ -4125,7 +4146,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chokidar@npm:^6.0.0":
+"chokidar@npm:^6.0.0, chokidar@npm:^6.0.1":
   version: 6.0.1
   resolution: "chokidar@npm:6.0.1"
   dependencies:
@@ -5319,7 +5340,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"git-url-parse@npm:^16.1.0":
+"git-url-parse@npm:^16.1.1":
   version: 16.1.1
   resolution: "git-url-parse@npm:16.1.1"
   dependencies:
@@ -5605,7 +5626,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hast-util-to-html@npm:^9.0.0, hast-util-to-html@npm:^9.0.6, hast-util-to-html@npm:^9.0.7":
+"hast-util-to-html@npm:^9.0.0, hast-util-to-html@npm:^9.0.7":
   version: 9.0.7
   resolution: "hast-util-to-html@npm:9.0.7"
   dependencies:
@@ -6023,9 +6044,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"isomorphic-git@npm:^1.44.16":
-  version: 1.45.10
-  resolution: "isomorphic-git@npm:1.45.10"
+"isomorphic-git@npm:^1.45.14":
+  version: 1.45.16
+  resolution: "isomorphic-git@npm:1.45.16"
   dependencies:
     async-lock: "npm:^1.4.1"
     clean-git-ref: "npm:^2.0.1"
@@ -6038,7 +6059,7 @@ __metadata:
     simple-get: "npm:^4.0.1"
   bin:
     isogit: cli.cjs
-  checksum: 10c0/edcf2fe1722a16f088f5e85ecce3527db7aa5701ecf68950e36c166caafab27afccfad0d610b35d1f9042d723e2f5ca6f9438cc5beecbb94a067b656c7bc184c
+  checksum: 10c0/d0db9053919498322bf50e0f986f1e6e32ba89ea6871ffea3c58697f31708c231b68669d0134143675b4cfa78506c9370d842c1efad4df63bad051a746188be6
   languageName: node
   linkType: hard
 
@@ -7078,7 +7099,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
+"minimatch@npm:^11.0.19":
+  version: 11.0.22
+  resolution: "minimatch@npm:11.0.22"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.10"
+    brace-expansion: "npm:^5.1.6"
+  checksum: 10c0/e65d3680c1f32a573e72171d57558f6a0e89f0921202a2302bebfd2929d401fd59615f8f6cfba8256e8655c5ef61df1ef1768cb420b333a8b3d20a88cb52ab6e
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:^11.0.8":
   version: 11.0.13
   resolution: "minimatch@npm:11.0.13"
   dependencies:
@@ -9073,19 +9104,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"shiki@npm:^4.6.0":
-  version: 4.6.1
-  resolution: "shiki@npm:4.6.1"
+"shiki@npm:^4.6.1":
+  version: 4.8.2
+  resolution: "shiki@npm:4.8.2"
   dependencies:
-    "@shikijs/core": "npm:4.6.1"
-    "@shikijs/engine-javascript": "npm:4.6.1"
-    "@shikijs/engine-oniguruma": "npm:4.6.1"
-    "@shikijs/langs": "npm:4.6.1"
-    "@shikijs/themes": "npm:4.6.1"
-    "@shikijs/types": "npm:4.6.1"
+    "@shikijs/core": "npm:4.8.2"
+    "@shikijs/engine-javascript": "npm:4.8.2"
+    "@shikijs/engine-oniguruma": "npm:4.8.2"
+    "@shikijs/langs": "npm:4.8.2"
+    "@shikijs/themes": "npm:4.8.2"
+    "@shikijs/types": "npm:4.8.2"
     "@shikijs/vscode-textmate": "npm:^10.1.0"
     "@types/hast": "npm:^3.0.5"
-  checksum: 10c0/373f9a33c1c569f6d371b6d8c1c9749ec9458f307560497637520db5508217cef53dc3e822ae63a2c0a9836f0e11beb07faf1cba29ce7c1fe4af375ff1175ec4
+  checksum: 10c0/dc729f608f7c10c17857a44d777714975148c5a1fcd891c586247f3ff387568451e7ad505b8cc058b46b65b0719a9e7c1376f5b217f526a51f26a2b32319b8e8
   languageName: node
   linkType: hard
 
@@ -9900,6 +9931,50 @@ __metadata:
     webpack:
       optional: true
   checksum: 10c0/f2fd0e6df3af3bccc07fc72b335f9b13256466a0b004cf362625044a50449d471ab8c1670e7c0baa21aa90aec2b8a6cdd5bf804cbf73b30ba05d77d72f11a86f
+  languageName: node
+  linkType: hard
+
+"unplugin@npm:^3.8.0":
+  version: 3.8.0
+  resolution: "unplugin@npm:3.8.0"
+  dependencies:
+    "@jridgewell/remapping": "npm:^2.3.5"
+    "@rolldown/pluginutils": "npm:^1.1.2"
+    picomatch: "npm:^4.0.7"
+    webpack-virtual-modules: "npm:^0.6.2"
+  peerDependencies:
+    "@farmfe/core": "*"
+    "@rsbuild/core": "*"
+    "@rspack/core": "*"
+    bun-types-no-globals: "*"
+    esbuild: "*"
+    rolldown: "*"
+    rollup: "*"
+    unloader: "*"
+    vite: "*"
+    webpack: "*"
+  peerDependenciesMeta:
+    "@farmfe/core":
+      optional: true
+    "@rsbuild/core":
+      optional: true
+    "@rspack/core":
+      optional: true
+    bun-types-no-globals:
+      optional: true
+    esbuild:
+      optional: true
+    rolldown:
+      optional: true
+    rollup:
+      optional: true
+    unloader:
+      optional: true
+    vite:
+      optional: true
+    webpack:
+      optional: true
+  checksum: 10c0/35a09e4f8d4717b022f9455603f6a9efab4f1a472a1cc8f97c29df05dd068929b85262c9c000bd90ee838efc85ef043f5be54e760cbda3fb5a153aa1f0a06d8f
   languageName: node
   linkType: hard
 
